@@ -1,0 +1,21 @@
+.main,
+.page-shell {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.page-shell {
+  display: flex;
+  flex-direction: column;
+}
+
+app-header {
+  flex: 0 0 auto;
+}
+
+app-home {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 0;
+}
